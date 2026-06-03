@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+
+  <url>
+    <loc>https://gamecodex.info/</loc>
+    <priority>1.00</priority>
+    <changefreq>daily</changefreq>
+  </url>
+
+
+  <url>
+    <loc>https://gamecodex.info/pages/about-pixel-edition.php</loc>
+    <priority>0.80</priority>
+    <changefreq>yearly</changefreq>
+  </url>
+
+
+  <url>
+    <loc>https://gamecodex.info/pages/game-reviews.php</loc>
+    <priority>0.75</priority>
+    <changefreq>weekly</changefreq>
+  </url>
+
+
+  <url>
+    <loc>https://gamecodex.info/pages/gaming-newsroom.php</loc>
+    <priority>0.70</priority>
+    <changefreq>daily</changefreq>
+  </url>
+
+
+  <url>
+    <loc>https://gamecodex.info/pages/contact-pixel-edition.php</loc>
+    <priority>0.60</priority>
+    <changefreq>yearly</changefreq>
+  </url>
+
+  <url>
+    <loc>https://gamecodex.info/legal/privacy-policy.php</loc>
+    <priority>0.30</priority>
+    <changefreq>yearly</changefreq>
+  </url>
+
+
+  <url>
+    <loc>https://gamecodex.info/legal/terms-of-use.php</loc>
+    <priority>0.30</priority>
+    <changefreq>yearly</changefreq>
+  </url>
+
+  <url>
+    <loc>https://gamecodex.info/legal/cookie-policy.php</loc>
+    <priority>0.30</priority>
+    <changefreq>yearly</changefreq>
+  </url>
+
+</urlset>
